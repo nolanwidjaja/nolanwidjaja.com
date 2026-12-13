@@ -1,0 +1,70 @@
+---
+// Static inline SVG; colors come from the theme tokens in global.css, so it
+// switches with light/dark mode without any client JS.
+---
+
+<svg
+  class="study-loop"
+  viewBox="0 0 340 356"
+  role="img"
+  aria-labelledby="study-loop-title study-loop-desc"
+>
+  <title id="study-loop-title">The PreACT Lab study loop</title>
+  <desc id="study-loop-desc">
+    Set a goal, then research. During group study we repeated a loop each session: learn, practice,
+    diagnose by reviewing mistakes, and improve by doing better the next time, then back to learn.
+    We met 4 weekends plus 1 online session. After the loop, we took the test and measured the
+    results.
+  </desc>
+  <defs>
+    <marker id="sl-head-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path class="sl-head-muted" d="M0 0 L10 5 L0 10 z"></path>
+    </marker>
+    <marker id="sl-head-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path class="sl-head-accent" d="M0 0 L10 5 L0 10 z"></path>
+    </marker>
+  </defs>
+
+  <!-- One-time steps: before -->
+  <rect class="sl-once" x="10" y="10" width="140" height="36" rx="6"></rect>
+  <text class="sl-text" x="80" y="28">Set a goal</text>
+  <path class="sl-line" d="M153 28 H186" marker-end="url(#sl-head-muted)"></path>
+  <rect class="sl-once" x="190" y="10" width="140" height="36" rx="6"></rect>
+  <text class="sl-text" x="260" y="28">Research</text>
+  <path class="sl-line" d="M260 49 V78" marker-end="url(#sl-head-muted)"></path>
+
+  <!-- The loop -->
+  <rect class="sl-panel" x="2" y="84" width="336" height="200" rx="8"></rect>
+  <text class="sl-label" x="20" y="108">GROUP STUDY</text>
+  <text class="sl-meta" x="20" y="124">repeat every session</text>
+  <text class="sl-meta sl-end" x="320" y="108">4 weekends</text>
+  <text class="sl-meta sl-end" x="320" y="124">+ 1 online</text>
+
+  <rect class="sl-node" x="34" y="144" width="120" height="40" rx="6"></rect>
+  <text class="sl-text" x="94" y="164">Learn</text>
+
+  <rect class="sl-node" x="186" y="144" width="120" height="40" rx="6"></rect>
+  <text class="sl-text" x="246" y="164">Practice</text>
+
+  <rect class="sl-node" x="186" y="224" width="120" height="40" rx="6"></rect>
+  <text class="sl-text" x="246" y="237">Diagnose</text>
+  <text class="sl-sub" x="246" y="253">review mistakes</text>
+
+  <rect class="sl-node" x="34" y="224" width="120" height="40" rx="6"></rect>
+  <text class="sl-text" x="94" y="237">Improve</text>
+  <text class="sl-sub" x="94" y="253">do better next time</text>
+
+  <path class="sl-line sl-accent" d="M157 164 H182" marker-end="url(#sl-head-accent)"></path>
+  <path class="sl-line sl-accent" d="M246 187 V220" marker-end="url(#sl-head-accent)"></path>
+  <path class="sl-line sl-accent" d="M183 244 H158" marker-end="url(#sl-head-accent)"></path>
+  <path class="sl-line sl-accent" d="M94 221 V188" marker-end="url(#sl-head-accent)"></path>
+  <text class="sl-meta sl-accent-text" x="170" y="204">repeat</text>
+
+  <!-- One-time steps: after -->
+  <path class="sl-line" d="M80 287 V313" marker-end="url(#sl-head-muted)"></path>
+  <rect class="sl-once" x="10" y="316" width="140" height="36" rx="6"></rect>
+  <text class="sl-text" x="80" y="334">Take the test</text>
+  <path class="sl-line" d="M153 334 H186" marker-end="url(#sl-head-muted)"></path>
+  <rect class="sl-once" x="190" y="316" width="140" height="36" rx="6"></rect>
+  <text class="sl-text" x="260" y="334">Measure the results</text>
+</svg>
