@@ -10,6 +10,10 @@ describe('formatDate', () => {
   it('does not zero-pad the day', () => {
     expect(formatDate(new Date('2026-01-05T12:00:00Z'))).toBe('January 5, 2026');
   });
+
+  it('keeps frontmatter dates (UTC midnight) on the same calendar day', () => {
+    expect(formatDate(new Date('2026-12-03'))).toBe('December 3, 2026');
+  });
 });
 
 describe('sortByDateDesc', () => {
