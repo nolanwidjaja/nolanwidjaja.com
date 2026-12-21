@@ -2,6 +2,7 @@
 import ThemeToggle from './ThemeToggle.astro';
 
 const links = [
+  { href: '/usaco', label: 'USACO' },
   { href: '/preact-lab', label: 'PreACT Lab' },
   { href: '/blog', label: 'Blog' },
 ];
@@ -12,17 +13,17 @@ const isActive = (href: string) => path === href || path.startsWith(href + '/');
 <header
   class="sticky top-0 z-10 border-b border-border bg-bg/80 backdrop-blur-md"
 >
-  <div class="mx-auto flex max-w-content items-center justify-between px-6 py-4">
-    <a href="/" class="font-serif text-lg font-semibold !text-text hover:!text-accent">
+  <div class="mx-auto flex max-w-content items-center justify-between gap-2 px-6 py-4">
+    <a href="/" class="whitespace-nowrap font-serif text-base font-semibold sm:text-lg !text-text hover:!text-accent">
       Nolan Widjaja
     </a>
-    <nav class="flex items-center gap-5">
+    <nav class="flex items-center gap-2 sm:gap-5">
       {
         links.map((link) => (
           <a
             href={link.href}
             class:list={[
-              'text-sm hover:!text-accent',
+              'whitespace-nowrap text-sm hover:!text-accent',
               isActive(link.href) ? '!text-accent' : '!text-text-muted',
             ]}
           >
@@ -35,7 +36,7 @@ const isActive = (href: string) => path === href || path.startsWith(href + '/');
         target="_blank"
         rel="noopener noreferrer"
         aria-label="GitHub"
-        class="text-text-muted hover:!text-accent"
+        class="hidden text-text-muted hover:!text-accent sm:block"
       >
         <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
           <path

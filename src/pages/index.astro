@@ -35,7 +35,10 @@ const recentPosts = sortByDateDesc(await getCollection('blog')).slice(0, 3);
       I’m a middle school student who spends a lot of time on the things that don’t show up on a report card: figuring out how I learn best, building small projects, and writing about what I learn along the way.
     </p>
     <p>
-      Right now, most of my energy goes into Codeforces and debate after completing the PreACT Lab's first trial. This site is where I keep track of that work and whatever comes next.
+      Right now, most of my energy goes into competitive programming and debate. After finishing the first trial of PreACT Lab, I’m taking on a new challenge: getting ready for USACO by solving Codeforces problems in C++.
+    </p>
+    <p class="mt-5">
+      This site is where I keep track of that work and whatever comes next.
     </p>
   </section>
 
@@ -43,6 +46,15 @@ const recentPosts = sortByDateDesc(await getCollection('blog')).slice(0, 3);
   <section class="mt-16">
     <h2 class="text-3xl font-semibold">Projects</h2>
     <ul class="mt-6 space-y-4">
+      <li>
+        <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5">
+          <a href="/usaco" class="whitespace-nowrap text-lg">USACO</a>
+          <span class="whitespace-nowrap text-sm text-text-muted">In progress · First contest January 2027</span>
+        </div>
+        <p class="mt-1 text-text-muted">
+          Preparing for USACO by solving Codeforces problems in C++.
+        </p>
+      </li>
       <li>
         <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5">
           <a href="/preact-lab" class="whitespace-nowrap text-lg">PreACT Lab</a>
