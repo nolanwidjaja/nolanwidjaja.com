@@ -1,0 +1,94 @@
+---
+import Page from '../layouts/Page.astro';
+
+const plan = [
+  { label: 'Language', value: 'C++' },
+  { label: 'Practice', value: 'Codeforces' },
+  { label: 'First contest', value: 'USACO, January 2027' },
+  { label: 'First goal', value: 'Silver before high school' },
+  { label: 'Long term', value: 'Platinum' },
+];
+---
+
+<Page
+  title="USACO | Nolan Widjaja"
+  description="Preparing for USACO by solving Codeforces problems in C++."
+>
+  <!-- Header -->
+  <header>
+    <div class="flex flex-wrap items-center gap-3">
+      <h1 class="text-4xl font-bold sm:text-5xl">USACO</h1>
+      <span
+        class="rounded-full border border-border px-2.5 py-0.5 text-xs uppercase tracking-wide text-text-muted"
+      >
+        In progress
+      </span>
+    </div>
+    <p class="mt-3 font-serif text-xl text-text-muted">Competitive programming in C++.</p>
+  </header>
+
+  <!-- Why -->
+  <section class="mt-14">
+    <h2 class="text-2xl font-semibold">Why I started this</h2>
+    <p class="mt-4">
+      After finishing the first trial of PreACT Lab, I wanted to challenge myself in a different
+      area: competitive programming.
+    </p>
+    <p class="mt-4">
+      I’ve been solving problems on Codeforces in C++, and now I’m preparing for my first USACO
+      contest in January 2027.
+    </p>
+  </section>
+
+  <!-- Goals -->
+  <section class="mt-14">
+    <h2 class="text-2xl font-semibold">Goals</h2>
+    <p class="mt-4">
+      My first goal is to reach Silver before entering high school. Longer term, I want to work my
+      way up to Platinum.
+    </p>
+    <dl class="mt-6 space-y-2">
+      {
+        plan.map((item) => (
+          <div class="flex gap-3">
+            <dt class="w-28 shrink-0 text-text-muted">{item.label}</dt>
+            <dd>{item.value}</dd>
+          </div>
+        ))
+      }
+    </dl>
+  </section>
+
+  <!-- Tracking -->
+  <section class="mt-14">
+    <h2 class="text-2xl font-semibold">What I’ll track here</h2>
+    <p class="mt-4">
+      This page is where I’ll keep track of my practice, contest results, mistakes, and what I learn
+      along the way.
+    </p>
+  </section>
+
+  <!-- Codeforces -->
+  <section class="mt-14">
+    <div class="rounded-lg border border-border bg-surface px-5 py-4">
+      <p>
+        You can find me here on Codeforces:
+        <a
+          href="https://codeforces.com/profile/voyagerrr"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="font-mono font-medium"
+        >voyagerrr&nbsp;&nearr;</a>
+      </p>
+      <p class="mt-2 text-sm text-text-muted">
+        My solutions are on GitHub:
+        <a
+          href="https://github.com/nolanwidjaja/codeforces"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="font-mono"
+        >codeforces</a>
+      </p>
+    </div>
+  </section>
+</Page>
